@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #0d0d0f;
+  --color-foreground: #e0e0e0;
+  --color-accent: #ff6b00;
+  --color-accent-glow: rgba(255, 107, 0, 0.3);
+  --color-glass-bg: rgba(255, 255, 255, 0.03);
+  --color-glass-border: rgba(255, 255, 255, 0.08);
+}
+
+@layer utilities {
+  .glass-panel {
+    background: var(--color-glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--color-glass-border);
+  }
+
+  .glow-orange {
+    box-shadow: 0 0 30px var(--color-accent-glow);
+  }
+
+  .pad-glow {
+    background: radial-gradient(circle at center, rgba(255, 107, 0, 0.2) 0%, transparent 70%);
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Playtronica Visualizer",
+  "description": "An audio-reactive visualizer designed for Playtronica TouchMe, responding to MIDI inputs with a glowing sun effect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
